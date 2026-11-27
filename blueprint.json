@@ -1,0 +1,251 @@
+{
+  "id": "git-test",
+  "name": "GitTest",
+  "tagline": "We build modern, resilient, and scalable capabilities tailored to your goals. Launch faster, operate smarter, and outperform expectations.",
+  "business_type": "general",
+  "language": "en",
+  "theme": {
+    "primary_color": "#2563EB",
+    "secondary_color": "#0D9488",
+    "background_style": "light",
+    "font_family": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "border_radius": "rounded-xl"
+  },
+  "seo": {
+    "title": "GitTest | High-Impact Modern Solutions",
+    "description": "Discover GitTest. Engineered to scale your operations, enhance customer engagement, and drive market-leading results.",
+    "keywords": [
+      "git-test",
+      "general",
+      "innovative",
+      "modern",
+      "automation",
+      "solutions"
+    ],
+    "author": "GitTest",
+    "canonical_url": null,
+    "og_image": null,
+    "twitter_card": "summary_large_image",
+    "site_name": "GitTest",
+    "locale": "en_US"
+  },
+  "nav": [
+    {
+      "label": "Features",
+      "href": "#features",
+      "is_cta": false
+    },
+    {
+      "label": "Pricing",
+      "href": "#pricing",
+      "is_cta": false
+    },
+    {
+      "label": "Reviews",
+      "href": "#testimonials",
+      "is_cta": false
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq",
+      "is_cta": false
+    },
+    {
+      "label": "Get Started",
+      "href": "#contact",
+      "is_cta": true
+    }
+  ],
+  "hero": {
+    "badge": "💡 Built for Growth & Performance",
+    "headline": "Transform Your Vision With GitTest",
+    "subheadline": "We build modern, resilient, and scalable capabilities tailored to your goals. Launch faster, operate smarter, and outperform expectations.",
+    "cta_primary_text": "Start Free Trial",
+    "cta_primary_href": "#contact",
+    "cta_secondary_text": "Explore Features",
+    "cta_secondary_href": "#features",
+    "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    "image_alt": "GitTest product dashboard interface"
+  },
+  "features": {
+    "title": "Engineered for Peak Performance",
+    "subtitle": "Explore the capabilities that set our platform apart from traditional alternatives.",
+    "items": [
+      {
+        "title": "Rapid Deployment & Scalability",
+        "description": "Zero-friction rollout across global edge infrastructure with built-in 99.99% uptime guarantees.",
+        "icon": "zap",
+        "tag": "Lightning Fast"
+      },
+      {
+        "title": "Enterprise-Grade Security",
+        "description": "End-to-end data encryption, granular RBAC access controls, and strict compliance with modern security standards.",
+        "icon": "shield",
+        "tag": "Bank-Grade"
+      },
+      {
+        "title": "Automated Analytics & Insights",
+        "description": "Live real-time dashboards and predictive metrics to help you make informed, data-driven decisions.",
+        "icon": "chart",
+        "tag": "Smart Insights"
+      },
+      {
+        "title": "Seamless Ecosystem Integrations",
+        "description": "Effortlessly connect with your existing tools, databases, and APIs with turnkey webhooks.",
+        "icon": "puzzle",
+        "tag": "Plug & Play"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that fits your growth stage. Upgrade, downgrade, or cancel anytime.",
+    "tiers": [
+      {
+        "name": "Starter",
+        "price_monthly": "$29",
+        "price_yearly": "$24/mo",
+        "description": "Essential foundation for individuals, early projects, and small teams.",
+        "features": [
+          "Up to 5 active projects",
+          "Standard edge CDN hosting",
+          "Community support & docs",
+          "Daily automated backups"
+        ],
+        "is_popular": false,
+        "cta_text": "Start Starter Plan",
+        "cta_href": "#contact"
+      },
+      {
+        "name": "Pro",
+        "price_monthly": "$79",
+        "price_yearly": "$65/mo",
+        "description": "Comprehensive power and automation for scaling teams and high-traffic applications.",
+        "features": [
+          "Unlimited active projects",
+          "Global multi-region edge deployment",
+          "Priority 24/7 technical support",
+          "Advanced analytics & telemetry",
+          "Custom domain SSL automation"
+        ],
+        "is_popular": true,
+        "cta_text": "Get Pro Access",
+        "cta_href": "#contact"
+      },
+      {
+        "name": "Enterprise",
+        "price_monthly": "$199",
+        "price_yearly": "$169/mo",
+        "description": "Tailored infrastructure, dedicated account management, and SLA guarantees.",
+        "features": [
+          "Dedicated compute & storage",
+          "Custom contract & tailored SLA",
+          "Dedicated account engineer",
+          "Single Sign-On (SSO / SAML)",
+          "Custom integrations & security review"
+        ],
+        "is_popular": false,
+        "cta_text": "Contact Enterprise",
+        "cta_href": "#contact"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Trusted by Forward-Thinking Teams",
+    "subtitle": "Read real stories from operators who scaled their online presence with us.",
+    "items": [
+      {
+        "quote": "Switching to GitTest cut our delivery cycle in half. The performance and polish are simply unmatched.",
+        "author_name": "Sarah Jenkins",
+        "author_title": "VP of Product, CloudTech",
+        "author_avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+        "rating": 5
+      },
+      {
+        "quote": "The cleanest architecture we have ever experienced. Everything just works out of the box with zero hassle.",
+        "author_name": "David Chen",
+        "author_title": "Lead Architect, Nexus Labs",
+        "author_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
+        "rating": 5
+      },
+      {
+        "quote": "Our conversion rates jumped by 34% within the first month. Our customers love the speed and modern design.",
+        "author_name": "Elena Rostova",
+        "author_title": "Managing Director, StudioOne",
+        "author_avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+        "rating": 5
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find quick answers to common queries regarding onboarding, billing, and technical architecture.",
+    "items": [
+      {
+        "question": "How quickly can we launch?",
+        "answer": "You can be up and running immediately. Our automated pipeline synthesizes and prepares all assets in under 60 seconds."
+      },
+      {
+        "question": "Can I connect my own custom domain?",
+        "answer": "Yes, absolutely. You can attach any custom domain or subdomain with fully automated SSL certification."
+      },
+      {
+        "question": "What hosting providers are supported?",
+        "answer": "Our sites are engineered as clean, high-performance static builds that deploy to one.com hosting via SFTP, GitHub Pages, or any global edge CDN."
+      },
+      {
+        "question": "Is my data secure?",
+        "answer": "Yes. We strictly adhere to best security practices: no unsafe inline scripts, strict CSP headers, and zero server-side exposure."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Ready to Build Something Great?",
+    "subtitle": "Get in touch with our team or schedule an interactive demo. We respond within 24 hours.",
+    "email": "contact@git-test.example.com",
+    "phone": "+1 (555) 019-2834",
+    "address": "Innovation Way, Suite 400",
+    "form_enabled": true,
+    "form_endpoint": null
+  },
+  "footer": {
+    "copyright_text": "© 2026 GitTest. All rights reserved.",
+    "tagline": "Empowering businesses worldwide with next-generation web technology.",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "#",
+        "is_cta": false
+      },
+      {
+        "label": "Terms of Service",
+        "href": "#",
+        "is_cta": false
+      },
+      {
+        "label": "Security",
+        "href": "#",
+        "is_cta": false
+      },
+      {
+        "label": "Contact",
+        "href": "#contact",
+        "is_cta": false
+      }
+    ],
+    "social_links": [
+      {
+        "platform": "github",
+        "url": "https://github.com"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://twitter.com"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://linkedin.com"
+      }
+    ]
+  }
+}

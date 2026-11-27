@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitTest | High-Impact Modern Solutions</title>
+    <meta name="description" content="Discover GitTest. Engineered to scale your operations, enhance customer engagement, and drive market-leading results.">
+    <meta name="author" content="GitTest">
+    <meta name="keywords" content="git-test, general, innovative, modern, automation, solutions">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GitTest | High-Impact Modern Solutions">
+    <meta property="og:description" content="Discover GitTest. Engineered to scale your operations, enhance customer engagement, and drive market-leading results.">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GitTest | High-Impact Modern Solutions">
+    <meta name="twitter:description" content="Discover GitTest. Engineered to scale your operations, enhance customer engagement, and drive market-leading results.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS with CDN Configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            500: '#2563EB',
+                            600: '#2563EB',
+                            700: '#2563EB',
+                        },
+                        accent: {
+                            500: '#0D9488',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "GitTest",
+      "description": "Discover GitTest. Engineered to scale your operations, enhance customer engagement, and drive market-leading results.",
+      "url": "https://example.com"
+    }
+    </script>
+
+    <style>
+        .accordion-content {
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+        }
+        .accordion-content.open {
+            max-height: 500px;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white transition-colors duration-200">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-accent-500 flex items-center justify-center text-white font-bold text-xl shadow-md shadow-brand-500/20">
+                        G
+                    </div>
+                    <span class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-slate-900 via-brand-600 to-slate-700 dark:from-white dark:via-slate-200 dark:to-slate-400 bg-clip-text text-transparent">
+                        GitTest
+                    </span>
+                </div>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8" aria-label="Main Navigation">
+                    <a href="#features" class="text-sm font-medium text-slate-600 hover:text-brand-600 dark:text-slate-300 dark:hover:text-white transition-colors">
+                        Features
+                    </a>
+                    <a href="#pricing" class="text-sm font-medium text-slate-600 hover:text-brand-600 dark:text-slate-300 dark:hover:text-white transition-colors">
+                        Pricing
+                    </a>
+                    <a href="#testimonials" class="text-sm font-medium text-slate-600 hover:text-brand-600 dark:text-slate-300 dark:hover:text-white transition-colors">
+                        Reviews
+                    </a>
+                    <a href="#faq" class="text-sm font-medium text-slate-600 hover:text-brand-600 dark:text-slate-300 dark:hover:text-white transition-colors">
+                        FAQ
+                    </a>
+                </nav>
+
+                <!-- Action Controls: Dark mode & CTA -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <!-- Dark Mode Toggle Button -->
+                    <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                        <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+
+                    <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-brand-600 hover:opacity-90 rounded-xl shadow-md shadow-brand-600/25 transition-all transform hover:-translate-y-0.5">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Overlay -->
+            <div id="mobile-menu" class="hidden md:hidden pb-6 pt-2 border-t border-slate-200 dark:border-slate-800">
+                <div class="flex flex-col space-y-4">
+                    <a href="#features" class="text-base font-medium text-slate-700 dark:text-slate-200 hover:text-brand-600 transition-colors">
+                        Features
+                    </a>
+                    <a href="#pricing" class="text-base font-medium text-slate-700 dark:text-slate-200 hover:text-brand-600 transition-colors">
+                        Pricing
+                    </a>
+                    <a href="#testimonials" class="text-base font-medium text-slate-700 dark:text-slate-200 hover:text-brand-600 transition-colors">
+                        Reviews
+                    </a>
+                    <a href="#faq" class="text-base font-medium text-slate-700 dark:text-slate-200 hover:text-brand-600 transition-colors">
+                        FAQ
+                    </a>
+                    <a href="#contact" class="text-base font-medium text-slate-700 dark:text-slate-200 hover:text-brand-600 transition-colors">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative overflow-hidden pt-16 pb-24 lg:pt-28 lg:pb-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-4xl mx-auto">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-600 dark:bg-brand-500/20 dark:text-brand-300 border border-brand-500/20 mb-8 animate-pulse">
+                        💡 Built for Growth &amp; Performance
+                    </div>
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.15]">
+                        Transform Your Vision With GitTest
+                    </h1>
+                    <p class="mt-6 text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                        We build modern, resilient, and scalable capabilities tailored to your goals. Launch faster, operate smarter, and outperform expectations.
+                    </p>
+                    <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-brand-600 hover:opacity-90 rounded-xl shadow-lg shadow-brand-600/30 transition-all transform hover:-translate-y-0.5">
+                            Start Free Trial
+                            <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                        <a href="#features" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-xl transition-all">
+                            Explore Features
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-16 lg:mt-24 max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-slate-700/80">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="GitTest product dashboard interface" class="w-full h-auto object-cover transform hover:scale-[1.01] transition-transform duration-500" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-24 bg-white dark:bg-slate-800/50 border-y border-slate-200 dark:border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                        Engineered for Peak Performance
+                    </h2>
+                    <p class="mt-4 text-lg text-slate-600 dark:text-slate-400">
+                        Explore the capabilities that set our platform apart from traditional alternatives.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700/80 hover:shadow-xl hover:border-brand-500/50 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2 block">
+                            Lightning Fast
+                        </span>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">
+                            Rapid Deployment &amp; Scalability
+                        </h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Zero-friction rollout across global edge infrastructure with built-in 99.99% uptime guarantees.
+                        </p>
+                    </div>
+                    <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700/80 hover:shadow-xl hover:border-brand-500/50 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2 block">
+                            Bank-Grade
+                        </span>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">
+                            Enterprise-Grade Security
+                        </h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            End-to-end data encryption, granular RBAC access controls, and strict compliance with modern security standards.
+                        </p>
+                    </div>
+                    <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700/80 hover:shadow-xl hover:border-brand-500/50 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2 block">
+                            Smart Insights
+                        </span>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">
+                            Automated Analytics &amp; Insights
+                        </h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Live real-time dashboards and predictive metrics to help you make informed, data-driven decisions.
+                        </p>
+                    </div>
+                    <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700/80 hover:shadow-xl hover:border-brand-500/50 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2 block">
+                            Plug &amp; Play
+                        </span>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">
+                            Seamless Ecosystem Integrations
+                        </h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Effortlessly connect with your existing tools, databases, and APIs with turnkey webhooks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                        Simple, Transparent Pricing
+                    </h2>
+                    <p class="mt-4 text-lg text-slate-600 dark:text-slate-400">
+                        Choose the plan that fits your growth stage. Upgrade, downgrade, or cancel anytime.
+                    </p>
+
+                    <!-- Billing Toggle -->
+                    <div class="mt-8 inline-flex items-center p-1 bg-slate-200 dark:bg-slate-800 rounded-xl">
+                        <button id="billing-monthly" class="px-5 py-2 text-sm font-semibold rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm transition-all">
+                            Monthly
+                        </button>
+                        <button id="billing-yearly" class="px-5 py-2 text-sm font-semibold rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all">
+                            Yearly <span class="ml-1 text-xs px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-bold">Save 20%</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                    <div class="flex flex-col justify-between p-8 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-lg">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Starter</h3>
+                            <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Essential foundation for individuals, early projects, and small teams.</p>
+                            <div class="mt-6 flex items-baseline">
+                                <span class="text-5xl font-extrabold text-slate-900 dark:text-white price-display" data-monthly="$29" data-yearly="$24/mo">$29</span>
+                                <span class="ml-2 text-sm font-medium text-slate-500 dark:text-slate-400 billing-period">/month</span>
+                            </div>
+
+                            <ul class="mt-8 space-y-4">
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Up to 5 active projects
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Standard edge CDN hosting
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Community support &amp; docs
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Daily automated backups
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-700">
+                            <a href="#contact" class="w-full inline-flex items-center justify-center px-6 py-3.5 text-sm font-bold rounded-xl transition-all bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-900 dark:text-white">
+                                Start Starter Plan
+                            </a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-between p-8 rounded-2xl bg-white dark:bg-slate-800 border-2 border-brand-500 shadow-2xl relative scale-105 z-10">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 px-4 py-1 bg-brand-600 text-white text-xs font-bold uppercase tracking-wider rounded-full shadow-md">
+                            Most Popular
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Pro</h3>
+                            <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Comprehensive power and automation for scaling teams and high-traffic applications.</p>
+                            <div class="mt-6 flex items-baseline">
+                                <span class="text-5xl font-extrabold text-slate-900 dark:text-white price-display" data-monthly="$79" data-yearly="$65/mo">$79</span>
+                                <span class="ml-2 text-sm font-medium text-slate-500 dark:text-slate-400 billing-period">/month</span>
+                            </div>
+
+                            <ul class="mt-8 space-y-4">
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Unlimited active projects
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Global multi-region edge deployment
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Priority 24/7 technical support
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Advanced analytics &amp; telemetry
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Custom domain SSL automation
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-700">
+                            <a href="#contact" class="w-full inline-flex items-center justify-center px-6 py-3.5 text-sm font-bold rounded-xl transition-all bg-brand-600 hover:opacity-90 text-white shadow-lg shadow-brand-600/30">
+                                Get Pro Access
+                            </a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-between p-8 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-lg">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Enterprise</h3>
+                            <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Tailored infrastructure, dedicated account management, and SLA guarantees.</p>
+                            <div class="mt-6 flex items-baseline">
+                                <span class="text-5xl font-extrabold text-slate-900 dark:text-white price-display" data-monthly="$199" data-yearly="$169/mo">$199</span>
+                                <span class="ml-2 text-sm font-medium text-slate-500 dark:text-slate-400 billing-period">/month</span>
+                            </div>
+
+                            <ul class="mt-8 space-y-4">
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Dedicated compute &amp; storage
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Custom contract &amp; tailored SLA
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Dedicated account engineer
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Single Sign-On (SSO / SAML)
+                                </li>
+                                <li class="flex items-center text-sm text-slate-700 dark:text-slate-300">
+                                    <svg class="w-5 h-5 text-emerald-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                    Custom integrations &amp; security review
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-700">
+                            <a href="#contact" class="w-full inline-flex items-center justify-center px-6 py-3.5 text-sm font-bold rounded-xl transition-all bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-900 dark:text-white">
+                                Contact Enterprise
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-24 bg-white dark:bg-slate-800/50 border-y border-slate-200 dark:border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                        Trusted by Forward-Thinking Teams
+                    </h2>
+                    <p class="mt-4 text-lg text-slate-600 dark:text-slate-400">
+                        Read real stories from operators who scaled their online presence with us.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div>
+                            <!-- Star Rating -->
+                            <div class="flex items-center space-x-1 text-amber-400 mb-4">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                            </div>
+                            <blockquote class="text-slate-700 dark:text-slate-300 italic leading-relaxed">
+                                "Switching to GitTest cut our delivery cycle in half. The performance and polish are simply unmatched."
+                            </blockquote>
+                        </div>
+                        <div class="mt-6 flex items-center space-x-4 pt-4 border-t border-slate-200 dark:border-slate-700">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=150&amp;q=80" alt="Sarah Jenkins" class="w-12 h-12 rounded-full object-cover border border-slate-300 dark:border-slate-600" loading="lazy">
+                            <div>
+                                <div class="font-bold text-slate-900 dark:text-white">Sarah Jenkins</div>
+                                <div class="text-xs text-slate-500 dark:text-slate-400">VP of Product, CloudTech</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div>
+                            <!-- Star Rating -->
+                            <div class="flex items-center space-x-1 text-amber-400 mb-4">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                            </div>
+                            <blockquote class="text-slate-700 dark:text-slate-300 italic leading-relaxed">
+                                "The cleanest architecture we have ever experienced. Everything just works out of the box with zero hassle."
+                            </blockquote>
+                        </div>
+                        <div class="mt-6 flex items-center space-x-4 pt-4 border-t border-slate-200 dark:border-slate-700">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=150&amp;q=80" alt="David Chen" class="w-12 h-12 rounded-full object-cover border border-slate-300 dark:border-slate-600" loading="lazy">
+                            <div>
+                                <div class="font-bold text-slate-900 dark:text-white">David Chen</div>
+                                <div class="text-xs text-slate-500 dark:text-slate-400">Lead Architect, Nexus Labs</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div>
+                            <!-- Star Rating -->
+                            <div class="flex items-center space-x-1 text-amber-400 mb-4">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                            </div>
+                            <blockquote class="text-slate-700 dark:text-slate-300 italic leading-relaxed">
+                                "Our conversion rates jumped by 34% within the first month. Our customers love the speed and modern design."
+                            </blockquote>
+                        </div>
+                        <div class="mt-6 flex items-center space-x-4 pt-4 border-t border-slate-200 dark:border-slate-700">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=150&amp;q=80" alt="Elena Rostova" class="w-12 h-12 rounded-full object-cover border border-slate-300 dark:border-slate-600" loading="lazy">
+                            <div>
+                                <div class="font-bold text-slate-900 dark:text-white">Elena Rostova</div>
+                                <div class="text-xs text-slate-500 dark:text-slate-400">Managing Director, StudioOne</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                        Frequently Asked Questions
+                    </h2>
+                    <p class="mt-4 text-lg text-slate-600 dark:text-slate-400">
+                        Find quick answers to common queries regarding onboarding, billing, and technical architecture.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="border border-slate-200 dark:border-slate-700 rounded-2xl bg-white dark:bg-slate-800 overflow-hidden">
+                        <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                            <span class="text-lg font-semibold text-slate-900 dark:text-white">How quickly can we launch?</span>
+                            <svg class="w-5 h-5 text-slate-500 transform transition-transform duration-200 accordion-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="accordion-content px-6 pb-6 text-slate-600 dark:text-slate-300 leading-relaxed">
+                            You can be up and running immediately. Our automated pipeline synthesizes and prepares all assets in under 60 seconds.
+                        </div>
+                    </div>
+                    <div class="border border-slate-200 dark:border-slate-700 rounded-2xl bg-white dark:bg-slate-800 overflow-hidden">
+                        <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                            <span class="text-lg font-semibold text-slate-900 dark:text-white">Can I connect my own custom domain?</span>
+                            <svg class="w-5 h-5 text-slate-500 transform transition-transform duration-200 accordion-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="accordion-content px-6 pb-6 text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Yes, absolutely. You can attach any custom domain or subdomain with fully automated SSL certification.
+                        </div>
+                    </div>
+                    <div class="border border-slate-200 dark:border-slate-700 rounded-2xl bg-white dark:bg-slate-800 overflow-hidden">
+                        <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                            <span class="text-lg font-semibold text-slate-900 dark:text-white">What hosting providers are supported?</span>
+                            <svg class="w-5 h-5 text-slate-500 transform transition-transform duration-200 accordion-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="accordion-content px-6 pb-6 text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Our sites are engineered as clean, high-performance static builds that deploy to one.com hosting via SFTP, GitHub Pages, or any global edge CDN.
+                        </div>
+                    </div>
+                    <div class="border border-slate-200 dark:border-slate-700 rounded-2xl bg-white dark:bg-slate-800 overflow-hidden">
+                        <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                            <span class="text-lg font-semibold text-slate-900 dark:text-white">Is my data secure?</span>
+                            <svg class="w-5 h-5 text-slate-500 transform transition-transform duration-200 accordion-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="accordion-content px-6 pb-6 text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Yes. We strictly adhere to best security practices: no unsafe inline scripts, strict CSP headers, and zero server-side exposure.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-slate-100 dark:bg-slate-800/80 border-t border-slate-200 dark:border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                            Ready to Build Something Great?
+                        </h2>
+                        <p class="mt-4 text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Get in touch with our team or schedule an interactive demo. We respond within 24 hours.
+                        </p>
+
+                        <div class="mt-8 space-y-4">
+                            <div class="flex items-center space-x-3 text-slate-700 dark:text-slate-300">
+                                <div class="w-10 h-10 rounded-lg bg-brand-500/10 text-brand-600 flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <span class="font-medium">contact@git-test.example.com</span>
+                            </div>
+                            <div class="flex items-center space-x-3 text-slate-700 dark:text-slate-300">
+                                <div class="w-10 h-10 rounded-lg bg-brand-500/10 text-brand-600 flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                </div>
+                                <span class="font-medium">+1 (555) 019-2834</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-white dark:bg-slate-900 p-8 sm:p-10 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800">
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Full Name</label>
+                                <input type="text" id="name" name="name" required placeholder="Jane Doe" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="jane@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Your Message</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="How can we help your business thrive?" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 px-6 text-center font-bold text-white bg-brand-600 hover:opacity-90 rounded-xl shadow-lg shadow-brand-600/30 transition-all">
+                                Send Message
+                            </button>
+                            <div id="form-feedback" class="hidden p-4 rounded-xl text-center text-sm font-medium"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-2">
+                        <div class="w-8 h-8 rounded-lg bg-brand-500 flex items-center justify-center text-white font-bold text-sm">
+                            G
+                        </div>
+                        <span class="text-xl font-bold text-white">GitTest</span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-sm">Empowering businesses worldwide with next-generation web technology.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-6">
+                    <a href="#" class="text-sm hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-sm hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="text-sm hover:text-white transition-colors">Security</a>
+                    <a href="#contact" class="text-sm hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>© 2026 GitTest. All rights reserved.</p>
+                <p>Synthesized with <span class="text-brand-500 font-semibold">Ultron Site Engine</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Client Scripts -->
+    <script>
+        // Theme Toggle Script
+        const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+        const themeToggleBtn = document.getElementById('theme-toggle');
+
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            themeToggleLightIcon.classList.remove('hidden');
+        } else {
+            document.documentElement.classList.remove('dark');
+            themeToggleDarkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            themeToggleDarkIcon.classList.toggle('hidden');
+            themeToggleLightIcon.classList.toggle('hidden');
+
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('color-theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('color-theme', 'dark');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Accordion FAQ Toggle
+        document.querySelectorAll('.accordion-toggle').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+                btn.setAttribute('aria-expanded', !isExpanded);
+                const content = btn.nextElementSibling;
+                const arrow = btn.querySelector('.accordion-arrow');
+
+                if (!isExpanded) {
+                    content.classList.add('open');
+                    arrow.classList.add('rotate-180');
+                } else {
+                    content.classList.remove('open');
+                    arrow.classList.remove('rotate-180');
+                }
+            });
+        });
+
+        // Pricing Period Toggle
+        const btnMonthly = document.getElementById('billing-monthly');
+        const btnYearly = document.getElementById('billing-yearly');
+        const priceDisplays = document.querySelectorAll('.price-display');
+        const billingPeriods = document.querySelectorAll('.billing-period');
+
+        if (btnMonthly && btnYearly) {
+            btnMonthly.addEventListener('click', () => {
+                btnMonthly.classList.add('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+                btnMonthly.classList.remove('text-slate-600', 'dark:text-slate-400');
+                btnYearly.classList.remove('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+                btnYearly.classList.add('text-slate-600', 'dark:text-slate-400');
+                priceDisplays.forEach(el => el.textContent = el.getAttribute('data-monthly'));
+                billingPeriods.forEach(el => el.textContent = '/month');
+            });
+
+            btnYearly.addEventListener('click', () => {
+                btnYearly.classList.add('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+                btnYearly.classList.remove('text-slate-600', 'dark:text-slate-400');
+                btnMonthly.classList.remove('bg-white', 'dark:bg-slate-700', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+                btnMonthly.classList.add('text-slate-600', 'dark:text-slate-400');
+                priceDisplays.forEach(el => el.textContent = el.getAttribute('data-yearly'));
+                billingPeriods.forEach(el => el.textContent = '/month (billed yearly)');
+            });
+        }
+
+        // Contact Form Submission Handler
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+        if (contactForm && formFeedback) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                formFeedback.className = 'p-4 rounded-xl text-center text-sm font-medium bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20';
+                formFeedback.textContent = '🎉 Thank you! Your message has been received. Our team will contact you shortly.';
+                formFeedback.classList.remove('hidden');
+                contactForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
